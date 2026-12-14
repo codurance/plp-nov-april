@@ -9,6 +9,7 @@ TypeScript config and tests.
 | Project | Description |
 | --- | --- |
 | [`fizzbuzz/`](./fizzbuzz) | FizzBuzz kata |
+| [`atm/`](./atm) | ATM kata |
 
 ## Working on a project
 
